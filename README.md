@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Turkey
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-turkey
+
+# Using yarn
+yarn add made-in-turkey
+```
+
 ## Contents
 
 
@@ -18,6 +28,7 @@
  - [HTML](#html)
  - [C](undefined)
  - [C++](#c-2)
+ - [Crystal](#crystal)
  - [ActionScript](#actionscript)
  - [Go](#go)
  - [Haskell](#haskell)
@@ -44,6 +55,7 @@
 | 436 | [@eserozvataf](https://github.com/eserozvataf)/[**laroux.js**](https://github.com/eserozvataf/laroux.js) | Micro jquery substitute for modern browsers | [:arrow_upper_right:](https://eserozvataf.github.io/laroux.js/) |
 | 310 | [@fatiherikli](https://github.com/fatiherikli)/[**dbpatterns**](https://github.com/fatiherikli/dbpatterns) | Dbpatterns is a service that allows you to create, share, explore database models on the web. Built on top of Django, Backbone. Patterns are stored on MongoDB, and uses Lettuce for BDD approach. | [:arrow_upper_right:](http://dbpatterns.com) |
 | 218 | [@fatiherikli](https://github.com/fatiherikli)/[**brainfuck-visualizer**](https://github.com/fatiherikli/brainfuck-visualizer) | Javascript Brainfuck Interpreter and Visualizer. Built with Backbone.js | [:arrow_upper_right:](http://fatiherikli.github.io/brainfuck-visualizer/) |
+| 195 | [@holyjs](https://github.com/holyjs)/[**holyjs**](https://github.com/holyjs/holyjs) | HolyJS - NodeJS Server Project Starter |  |
 | 189 | [@anonrig](https://github.com/anonrig)/[**slack-manager**](https://github.com/anonrig/slack-manager) | Agile Development tool for Slack. Basically, "Standup Meetings in Slack". |  |
 | 130 | [@fatiherikli](https://github.com/fatiherikli)/[**scrumboard**](https://github.com/fatiherikli/scrumboard) | scrumboard application with backbone.js, django and tastypie. | [:arrow_upper_right:](http://scrumboard.herokuapp.com) |
 | 83 | [@fatiherikli](https://github.com/fatiherikli)/[**backbone-autocomplet…**](https://github.com/fatiherikli/backbone-autocomplete) | An auto-complete widget built with Backbone.js | [:arrow_upper_right:](http://fatiherikli.github.com/backbone-autocomplete/) |
@@ -183,8 +195,12 @@
 | ------- | ---- | ----------- | --- |
 | 10500 | [@aspnetboilerplate](https://github.com/aspnetboilerplate)/[**aspnetboilerplate**](https://github.com/aspnetboilerplate/aspnetboilerplate) | ASP.NET MVC Boilerplate - Application Framework | [:arrow_upper_right:](http://www.aspnetboilerplate.com/) |
 | 8370 | [@abp](https://github.com/abpframework/abp)/[**abp**](https://github.com/abpframework/abp) | ABP Framework - Web Application Framework for ASP.NET Core | [:arrow_upper_right:](https://abp.io/) |
+| 2689 | [@serenity-is](https://github.com/serenity-is)/[**Serenity**](https://github.com/serenity-is/Serenity) | Business Apps Made Simple with Asp.Net Core MVC / TypeScript | [:arrow_upper_right:](https://serenity.is) |
+| 495 | [@enisn](https://github.com/enisn)/[**AutoFilterer**](https://github.com/enisn/AutoFilterer) | AutoFilterer is a mini filtering framework library for dotnet. The main purpose of the library is to generate LINQ expressions for Entities over DTOs automatically. The first aim is to be compatible with Open API 3.0 Specifications |  |
 | 153 | [@emreeren](https://github.com/emreeren)/[**SambaPOS-3**](https://github.com/emreeren/SambaPOS-3) | Touch Screen Restaurant POS | [:arrow_upper_right:](http://sambapos.com) |
 | 35 | [@Jaex](https://github.com/Jaex)/[**ImageVisualizer**](https://github.com/Jaex/ImageVisualizer) | Visual Studio 2015 Image Visualizer |  |
+| 23 | [@EngincanV](https://github.com/EngincanV)/[**SeoHelper**](https://github.com/EngincanV/SeoHelper) | This package helps you to add meta-tags, sitemap.xml and robots.txt into your project easily. |  |
+| 14 | [@EngincanV](https://github.com/EngincanV)/[**reCaptcha-V3**](https://github.com/EngincanV/reCaptcha-V3) | reCAPTCHA V3 for .NET 5 applications. |  |
 | 10 | [@detaybey](https://github.com/detaybey)/[**MimeBank**](https://github.com/detaybey/MimeBank) | A small file type checker for dotnet |  |
 | 9 | [@fatihboy](https://github.com/fatihboy)/[**RPI.GPIO**](https://github.com/fatihboy/RPI.GPIO) | Enterprisecoding Raspberry Pi C# GPIO library |  |
 | 7 | [@fatihboy](https://github.com/fatihboy)/[**Robosapien**](https://github.com/fatihboy/Robosapien) | Remote Control your Robosapien with usb-uirt and Kinect | [:arrow_upper_right:](http://enterprisecoding.com) |
@@ -242,6 +258,13 @@
 | 2 | [@onuryurtturk](https://github.com/onuryurtturk)/[**MazeGame**](https://github.com/onuryurtturk/MazeGame) | Maze Game developed with C Programming Language |  |
 | 2 | [@bilalcorbacioglu](https://github.com/bilalcorbacioglu)/[**Secret-Sharing**](https://github.com/bilalcorbacioglu/Secret-Sharing) | Shamir's Secret Sharing(Image) Algorithm |  |
 
+### Crystal #
+
+| :star2: | Name | Description | 🌍  |
+| ------- | ---- | ----------- | --- |
+| 3934 | [@kemalcr](https://github.com/kemalcr)/[**kemal**](https://github.com/kemalcr/kemal) | Fast, Effective, Simple Web Framework | [:arrow_upper_right:](https://kemalcr.com) |
+| 172 | [@f](https://github.com/f)/[**kamber**](https://github.com/f/kamber) | Static site server (basically blogs) with Crystal Language |  |
+
 ### ActionScript #
 
 | :star2: | Name | Description | 🌍  |
@@ -254,6 +277,7 @@
 
 | :star2: | Name | Description | 🌍  |
 | ------- | ---- | ----------- | --- |
+| 388 | [@Trendyol](https://github.com/Trendyol)/[**docker-shell**](https://github.com/Trendyol/docker-shell) | A simple interactive prompt for docker |  |
 | 22 | [@aligoren](https://github.com/aligoren)/[**gofret**](https://github.com/aligoren/gofret) | gofret is a Download Manager written in Go. | [:arrow_upper_right:](http://aligoren.github.io/gofret/) |
 | 5 | [@xis](https://github.com/xis)/[**baraka**](https://github.com/xis/baraka) | a tool for handling file uploads, simple and memory-friendly |  |
 | 3 | [@muratsplat](https://github.com/muratsplat)/[**highLevelStat**](https://github.com/muratsplat/highLevelStat) | A basic Go package that gets informations of system status on only Gnu/Linux Os |  |
@@ -462,6 +486,7 @@
 
 | :star2: | Name | Description | 🌍  |
 | ------- | ---- | ----------- | --- |
+| 4457 | [@seyhunak](https://github.com/seyhunak)/[**twitter-bootstrap-rails**](https://github.com/seyhunak/twitter-bootstrap-rails) | Twitter Bootstrap for Rails 8 Asset Pipeline |  |
 | 79 | [@marjinal1st](https://github.com/marjinal1st)/[**medium-editor-rails**](https://github.com/marjinal1st/medium-editor-rails) | Medium Editor integrated in Rails Asset Pipeline |  |
 | 56 | [@emrekutlu](https://github.com/emrekutlu)/[**paperclip-compressio…**](https://github.com/emrekutlu/paperclip-compression) | image compression processor for Paperclip |  |
 | 52 | [@sbagdat](https://github.com/sbagdat)/[**turkish_support**](https://github.com/sbagdat/turkish_support) | Turkish character support for core ruby methods. |  |
