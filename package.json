@@ -57,6 +57,7 @@
           "[HTML](#html)",
           "[C](undefined)",
           "[C++](#c-2)",
+          "[Crystal](#crystal)",
           "[ActionScript](#actionscript)",
           "[Go](#go)",
           "[Haskell](#haskell)",
@@ -131,6 +132,12 @@
               "[@fatiherikli](https://github.com/fatiherikli)/[**brainfuck-visualizer**](https://github.com/fatiherikli/brainfuck-visualizer)",
               "Javascript Brainfuck Interpreter and Visualizer. Built with Backbone.js",
               "[:arrow_upper_right:](http://fatiherikli.github.io/brainfuck-visualizer/)"
+            ],
+            [
+              "195",
+              "[@holyjs](https://github.com/holyjs)/[**holyjs**](https://github.com/holyjs/holyjs)",
+              "HolyJS - NodeJS Server Project Starter",
+              ""
             ],
             [
               "189",
@@ -937,6 +944,18 @@
               "[:arrow_upper_right:](https://abp.io/)"
             ],
             [
+              "2689",
+              "[@serenity-is](https://github.com/serenity-is)/[**Serenity**](https://github.com/serenity-is/Serenity)",
+              "Business Apps Made Simple with Asp.Net Core MVC / TypeScript",
+              "[:arrow_upper_right:](https://serenity.is)"
+            ],
+            [
+              "495",
+              "[@enisn](https://github.com/enisn)/[**AutoFilterer**](https://github.com/enisn/AutoFilterer)",
+              "AutoFilterer is a mini filtering framework library for dotnet. The main purpose of the library is to generate LINQ expressions for Entities over DTOs automatically. The first aim is to be compatible with Open API 3.0 Specifications",
+              ""
+            ],
+            [
               "153",
               "[@emreeren](https://github.com/emreeren)/[**SambaPOS-3**](https://github.com/emreeren/SambaPOS-3)",
               "Touch Screen Restaurant POS",
@@ -946,6 +965,18 @@
               "35",
               "[@Jaex](https://github.com/Jaex)/[**ImageVisualizer**](https://github.com/Jaex/ImageVisualizer)",
               "Visual Studio 2015 Image Visualizer",
+              ""
+            ],
+            [
+              "23",
+              "[@EngincanV](https://github.com/EngincanV)/[**SeoHelper**](https://github.com/EngincanV/SeoHelper)",
+              "This package helps you to add meta-tags, sitemap.xml and robots.txt into your project easily.",
+              ""
+            ],
+            [
+              "14",
+              "[@EngincanV](https://github.com/EngincanV)/[**reCaptcha-V3**](https://github.com/EngincanV/reCaptcha-V3)",
+              "reCAPTCHA V3 for .NET 5 applications.",
               ""
             ],
             [
@@ -1228,6 +1259,33 @@
         }
       },
       {
+        "h3": "Crystal #"
+      },
+      {
+        "table": {
+          "headers": [
+            ":star2:",
+            "Name",
+            "Description",
+            "🌍"
+          ],
+          "rows": [
+            [
+              "3934",
+              "[@kemalcr](https://github.com/kemalcr)/[**kemal**](https://github.com/kemalcr/kemal)",
+              "Fast, Effective, Simple Web Framework",
+              "[:arrow_upper_right:](https://kemalcr.com)"
+            ],
+            [
+              "172",
+              "[@f](https://github.com/f)/[**kamber**](https://github.com/f/kamber)",
+              "Static site server (basically blogs) with Crystal Language",
+              ""
+            ]
+          ]
+        }
+      },
+      {
         "h3": "ActionScript #"
       },
       {
@@ -1272,6 +1330,12 @@
             "🌍"
           ],
           "rows": [
+            [
+              "388",
+              "[@Trendyol](https://github.com/Trendyol)/[**docker-shell**](https://github.com/Trendyol/docker-shell)",
+              "A simple interactive prompt for docker",
+              ""
+            ],
             [
               "22",
               "[@aligoren](https://github.com/aligoren)/[**gofret**](https://github.com/aligoren/gofret)",
@@ -2415,6 +2479,12 @@
             "🌍"
           ],
           "rows": [
+            [
+              "4457",
+              "[@seyhunak](https://github.com/seyhunak)/[**twitter-bootstrap-rails**](https://github.com/seyhunak/twitter-bootstrap-rails)",
+              "Twitter Bootstrap for Rails 8 Asset Pipeline",
+              ""
+            ],
             [
               "79",
               "[@marjinal1st](https://github.com/marjinal1st)/[**medium-editor-rails**](https://github.com/marjinal1st/medium-editor-rails)",
