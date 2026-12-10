@@ -152,6 +152,7 @@ yarn add made-in-turkey
 | 2 | [@sercaneraslan](https://github.com/sercaneraslan)/[**angular-codepen-dire…**](https://github.com/sercaneraslan/angular-codepen-directive) | Angular Codepen Directive |  |
 |  | [@ArslantasM](https://github.com/ArslantasM)/[**Emergency_Management_and_Coordination_System**](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System) | Open source disaster coordination platform for local authorities with role-based panel structure and Next.js architecture. SDG compliant, Apache 2.0 & BSD-3 licensed. | [:arrow_upper_right:](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System) |
 |  | [@xenpian](https://github.com/xenpian)/[**gusgon.js**](https://github.com/xenpian/gusgon.js) | Official JavaScript / Node.js Bot SDK for GusGon voice, video, and community chat servers (Slash commands, Embeds, Interactive Buttons, Realtime Gateway & REST API). | [:arrow_upper_right:](https://gusgon.com) |
+|  | [@pzzaworks](https://github.com/pzzaworks)/[**verora-app**](https://github.com/pzzaworks/verora-app) | Web app for Verora, an AI oracle network on the Ethereum Sepolia testnet: browse AI agents, send end-to-end encrypted queries and stake ETH. | [:arrow_upper_right:](https://veroraprotocol.com) |
 
 ### Java #
 
