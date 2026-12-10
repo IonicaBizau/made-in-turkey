@@ -584,6 +584,12 @@
               ""
             ],
             [
+              "3",
+              "[@pzzaworks](https://github.com/pzzaworks)/[**pzza-code**](https://github.com/pzzaworks/pzza-code)",
+              "Grid terminal manager for agentic coding on macOS. Runs shells and AI coding agents side by side in tmux-backed terminals, locally or over SSH.",
+              "[:arrow_upper_right:](https://code.pzza.works)"
+            ],
+            [
               "2",
               "[@muratcorlu](https://github.com/muratcorlu)/[**eksigator-fox**](https://github.com/muratcorlu/eksigator-fox)",
               "Ekşigator için Firefox eklentisi",

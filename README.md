@@ -130,6 +130,7 @@ yarn add made-in-turkey
 | 3 | [@ozziest](https://github.com/ozziest)/[**cron-manager**](https://github.com/ozziest/cron-manager) | Cron Manager is a manager which you can define cron jobs easily without think about the cron regex. |  |
 | 3 | [@fatiherikli](https://github.com/fatiherikli)/[**twister.js**](https://github.com/fatiherikli/twister.js) | WAMP Client Implementation |  |
 | 3 | [@eserozvataf](https://github.com/eserozvataf)/[**personal-homepage**](https://github.com/eserozvataf/personal-homepage) | My personal homepage |  |
+| 3 | [@pzzaworks](https://github.com/pzzaworks)/[**pzza-code**](https://github.com/pzzaworks/pzza-code) | Grid terminal manager for agentic coding on macOS. Runs shells and AI coding agents side by side in tmux-backed terminals, locally or over SSH. | [:arrow_upper_right:](https://code.pzza.works) |
 | 2 | [@muratcorlu](https://github.com/muratcorlu)/[**eksigator-fox**](https://github.com/muratcorlu/eksigator-fox) | Ekşigator için Firefox eklentisi | [:arrow_upper_right:](https://addons.mozilla.org/en-US/firefox/addon/58195/) |
 | 2 | [@muratcorlu](https://github.com/muratcorlu)/[**istanbus-frontend**](https://github.com/muratcorlu/istanbus-frontend) | Web frontend for @challenge's istanbus project | [:arrow_upper_right:](http://istanbus.org) |
 | 2 | [@anonrig](https://github.com/anonrig)/[**iap-middleware**](https://github.com/anonrig/iap-middleware) |  |  |
