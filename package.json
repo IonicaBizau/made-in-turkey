@@ -714,6 +714,12 @@
               "[@xenpian](https://github.com/xenpian)/[**gusgon.js**](https://github.com/xenpian/gusgon.js)",
               "Official JavaScript / Node.js Bot SDK for GusGon voice, video, and community chat servers (Slash commands, Embeds, Interactive Buttons, Realtime Gateway & REST API).",
               "[:arrow_upper_right:](https://gusgon.com)"
+            ],
+            [
+              "",
+              "[@pzzaworks](https://github.com/pzzaworks)/[**pzza-docs**](https://github.com/pzzaworks/pzza-docs)",
+              "Customizable MDX documentation framework for Next.js with sidebar, search, theming, Mermaid diagrams, math and LLM-ready outputs.",
+              "[:arrow_upper_right:](https://docs.pzza.works)"
             ]
           ]
         }
