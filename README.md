@@ -120,6 +120,7 @@ yarn add made-in-turkey
 | 4 | [@sercaneraslan](https://github.com/sercaneraslan)/[**grunt-github-pages-f…**](https://github.com/sercaneraslan/grunt-github-pages-foldering) | This Grunt plugin is create folders recursively for Github URL paths. |  |
 | 4 | [@f](https://github.com/f)/[**twittersearch**](https://github.com/f/twittersearch) | Workshop Project for Ozgur Web Gunleri 2012 |  |
 | 4 | [@vigo](https://github.com/vigo)/[**git-tips**](https://github.com/vigo/git-tips) | Git versiyon kontrol sistemi ile ilgili Türkçe dökümantasyon ve ipuçları | [:arrow_upper_right:](http://vigo.github.io/git-tips/) |
+| 4 | [@astreus-ai](https://github.com/astreus-ai)/[**astreus**](https://github.com/astreus-ai/astreus) | Open-source TypeScript framework for building AI agents, with one interface for OpenAI, Claude, Gemini and Ollama. | [:arrow_upper_right:](https://astreus.org) |
 | 3 | [@OguzhanUmutlu](https://github.com/OguzhanUmutlu)/[**LightGameEngine**](https://github.com/OguzhanUmutlu/LightGameEngine) | English/Turkish supported 2D/3D Game Engine with a nice interface and block-based scripting! |  |
 | 3 | [@fatiherikli](https://github.com/fatiherikli)/[**kule-backbone-demo**](https://github.com/fatiherikli/kule-backbone-demo) | Sample kule app with Backbone | [:arrow_upper_right:](http://fatiherikli.github.io/kule-backbone-demo/) |
 | 3 | [@ahmet](https://github.com/ahmet)/[**grunt-macaron**](https://github.com/ahmet/grunt-macaron) | Grunt plugin for Macaron |  |

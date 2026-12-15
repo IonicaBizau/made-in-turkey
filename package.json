@@ -524,6 +524,12 @@
               "[:arrow_upper_right:](http://vigo.github.io/git-tips/)"
             ],
             [
+              "4",
+              "[@astreus-ai](https://github.com/astreus-ai)/[**astreus**](https://github.com/astreus-ai/astreus)",
+              "Open-source TypeScript framework for building AI agents, with one interface for OpenAI, Claude, Gemini and Ollama.",
+              "[:arrow_upper_right:](https://astreus.org)"
+            ],
+            [
               "3",
               "[@OguzhanUmutlu](https://github.com/OguzhanUmutlu)/[**LightGameEngine**](https://github.com/OguzhanUmutlu/LightGameEngine)",
               "English/Turkish supported 2D/3D Game Engine with a nice interface and block-based scripting!",
