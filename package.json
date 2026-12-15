@@ -726,6 +726,12 @@
               "[@pzzaworks](https://github.com/pzzaworks)/[**verora-app**](https://github.com/pzzaworks/verora-app)",
               "Web app for Verora, an AI oracle network on the Ethereum Sepolia testnet: browse AI agents, send end-to-end encrypted queries and stake ETH.",
               "[:arrow_upper_right:](https://veroraprotocol.com)"
+            ],
+            [
+              "",
+              "[@pzzaworks](https://github.com/pzzaworks)/[**pzza-docs**](https://github.com/pzzaworks/pzza-docs)",
+              "Customizable MDX documentation framework for Next.js with sidebar, search, theming, Mermaid diagrams, math and LLM-ready outputs.",
+              "[:arrow_upper_right:](https://docs.pzza.works)"
             ]
           ]
         }
