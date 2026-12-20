@@ -245,6 +245,7 @@ yarn add made-in-turkey
 | 3 | [@deralation](https://github.com/deralation)/[**socialbug**](https://github.com/deralation/socialbug) |  |  |
 | 2 | [@altugyigit](https://github.com/altugyigit)/[**BioMatch**](https://github.com/altugyigit/BioMatch) | Matching Algorithms |  |
 | 2 | [@deralation](https://github.com/deralation)/[**test-repo**](https://github.com/deralation/test-repo) |  |  |
+| 1 | [@myasincavdar](https://github.com/myasincavdar)/[**dojutsu-ascii-wallpaper-studio**](https://github.com/myasincavdar/dojutsu-ascii-wallpaper-studio) | Animated anime eyes drawn live in ASCII characters with WebGL2 shaders, for the browser, Lively Wallpaper, Wallpaper Engine and as a Windows screen saver. | [:arrow_upper_right:](https://myasincavdar.github.io/dojutsu-ascii-wallpaper-studio/) |
 
 ### C #
 
